@@ -1,5 +1,5 @@
 ---
-id: Home
+id: home
 type: Home
 ---
 Bienvenido a este **mapa de aprendizaje** sobre **Complex Problem Solving (CPS)**.
