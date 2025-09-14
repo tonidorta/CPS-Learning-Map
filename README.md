@@ -11,7 +11,7 @@ Tienes más información sobre qué es CPS Learning Map en **[este enlace de CPS
 
 ## Herramientas empleadas
 
-A través de [**Obsidian**](https://es.wikipedia.org/wiki/Obsidian_(software)) y [**Cosma**](https://cosma.arthurperret.fr/). El proyecto [**Obsidian2Cosma](https://github.com/kevinpolisano/obsidian2cosma)** de Kévin Polisano permite la conversión.
+A través de [**Obsidian**](https://es.wikipedia.org/wiki/Obsidian_(software)) y [**Cosma**](https://cosma.arthurperret.fr/). El proyecto [**Obsidian2Cosma](https://github.com/kevinpolisano/obsidian2cosma) de Kévin Polisano permite la conversión.
 
 ## Cómo crear tu propio CPS Learning Map
 
@@ -19,7 +19,7 @@ Paso 1. Crea una copia de este repositorio, descargándote los archivos.
 
 Paso 2. Una vez realizada la descarga, puedes obtener gratuitamente Obsidian y abrir con dicha herramienta la carpeta donde se encuentran los archivos .md. Si eres nuevo en Obsidian, te bastará saber que la edición de los nodos es extremadamente sencilla, y hay muchos tutoriales para aprender a utilizar el software.
 
-Paso 3. Instala el script de Obsidian2Cosma y los paquetes requeridos (fundamentalmente python y cosma). En el Readme de [**Obsidian2Cosma](https://github.com/kevinpolisano/obsidian2cosma)** tienes más detalles
+Paso 3. Instala el script de Obsidian2Cosma y los paquetes requeridos (fundamentalmente python y cosma). En el Readme de [**Obsidian2Cosma](https://github.com/kevinpolisano/obsidian2cosma) tienes más detalles
 
 Paso 4. Adapta el repositorio Obsidian a Cosma, a través de la línea de comandos, con unas instrucciones similares a estas:
 

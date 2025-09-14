@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "63e3f43d8be08e49",
+    "type": "split",
+    "children": [
+      {
+        "id": "865c186aad7ad88d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a7735959bd776d90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Señales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Señales"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1057978832d8f4a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "3d0d1b4b13651a7d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a04dda273cb0c3d9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "91a66bb7fcb8fc5d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "&",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "45d57a3990b3a115",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "deaa799b369389cf",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7451a2cfc7383e7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "56fc17dbf0346d60",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Zeitgeist.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Zeitgeist"
+            }
+          },
+          {
+            "id": "9de1494ed8a31fe5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Zeitgeist.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Zeitgeist"
+            }
+          },
+          {
+            "id": "430b67bba7ffeed8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "64e43af7656ffed3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Zeitgeist.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Zeitgeist"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "a7735959bd776d90",
+  "lastOpenFiles": [
+    "Estoicismo.md",
+    "Autodisciplina.md",
+    "Business Acumen.md",
+    "Business Acumen - Empresas.md",
+    "Entornos multiculturales.md",
+    "Entorno ambiental (PESTEL).md",
+    "Adversarial Collaboration.md",
+    "Agile.md",
+    "Análisis sectorial.md",
+    "Backcasting.md",
+    "Análisis y sensemaking.md",
+    "Automatización RPA.md",
+    "Antifragilidad y hormesis.md",
+    "Arquitectura de incentivos.md",
+    "Blockchain y Web3.md",
+    "Cambio organizacional.md",
+    "Ciberseguridad.md",
+    "Cloud Computing.md",
+    "Comunicación no verbal.md",
+    "Computación cuántica.md",
+    "Data Science.md",
+    "Comunicación.md",
+    "CPS Mindset & Approach.md",
+    "Convergencia IA & Complejidad.md",
+    "Economía.md",
+    "DISC.md"
+  ]
+}
